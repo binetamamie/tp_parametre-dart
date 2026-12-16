@@ -34,6 +34,7 @@ class _PageCompteurState extends State<PageCompteur> {
               Text(
                 "${widget._compteur}",
                 style: TextStyle(fontSize: 50),
+                // test
               ),
             ],
           ),
