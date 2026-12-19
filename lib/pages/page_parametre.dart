@@ -37,7 +37,7 @@ class PageParametre extends StatelessWidget {
            
             ),
             ListTile(
-              leading: Icon(Icons.local_florist_outlined,
+              leading: Icon(Icons.local_offer_outlined,
               color: Colors.white,),
               title: Text(
                 'promotions',style: TextStyle (color:Colors.white),
