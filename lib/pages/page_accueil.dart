@@ -63,6 +63,12 @@ class PageAccueil extends StatelessWidget {
                 borderRadius: BorderRadius.circular(10),
               ),
             ),
+            //ajout d'une image locale
+            Image.asset(
+              "assets/images/logo-esmt.jpg",
+              width: 200,
+              height: 200,
+            )
           ],),
         ),),
     ),
